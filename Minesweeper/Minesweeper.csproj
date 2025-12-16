@@ -88,6 +88,9 @@
     </Compile>
     <Compile Include="Square.cs" />
     <Compile Include="EventArgs.cs" />
+    <Compile Include="UI\UITheme.cs" />
+    <Compile Include="UI\ModernCellControl.cs" />
+    <Compile Include="UI\ModernMenuStrip.cs" />
     <EmbeddedResource Include="GameWonForm.resx">
       <DependentUpon>GameWonForm.cs</DependentUpon>
     </EmbeddedResource>
